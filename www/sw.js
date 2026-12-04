@@ -73,3 +73,18 @@ self.addEventListener('fetch', event => {
     }
   })());
 });
+window.addEventListener('DOMContentLoaded', () => {
+  const isCapacitorNative =
+    window.Capacitor &&
+    typeof window.Capacitor.isNativePlatform === 'function' &&
+    window.Capacitor.isNativePlatform();
+
+  const isStandalonePwa =
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.navigator.standalone === true;
+
+  if (isCapacitorNative || isStandalonePwa) {
+    document.documentElement.classList.add('is-native-app');
+  }
+});
+
