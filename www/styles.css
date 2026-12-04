@@ -381,3 +381,8 @@ html:not(.dark) #clearHistoryBtn{background:#fff1f2!important;color:#b91c1c!impo
   #resultSection>div:last-child>.flex.items-center.justify-between{grid-template-columns:1fr!important;text-align:right!important}
   #resultSection>div:last-child>.flex.items-center.justify-between span{display:flex!important;justify-content:space-between!important}
 }
+.is-native-app #install-btn,
+.is-native-app .install-btn {
+  display: none !important;
+}
+
